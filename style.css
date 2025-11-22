@@ -1,0 +1,100 @@
+html {
+    font-family: 'Raleway', sans-serif;
+    color: white;
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: linear-gradient(270deg, #06C050 0.83%, #0575E6);
+}
+section {
+    min-height: 100vh;
+}
+
+.pil {
+    width: 40px;
+    height: 40px;
+    border-left: white 10px solid;
+    border-top: white 10px solid;
+    position: fixed;
+    bottom: 50px;
+    right: 200px;
+    animation: upanddown 0.7s infinite ease-out alternate;
+    transition: all 0.3s;
+}
+
+@keyframes upanddown {
+    from {
+        transform: translateY(0) rotate(45deg);
+    } to {
+        transform: translateY(-25px) rotate(45deg);
+    }
+}
+.s1 {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.s1 h1 {
+    font-weight: 600;
+    font-size: 48px;
+    margin: 10px;
+}
+
+.s1 h3 {
+    margin: 0 0 40px 0;
+}
+
+.cta {
+    border: none;
+    background: none;
+    color: white;
+    border: solid white 2px;
+    border-radius: 1.5em;
+    width: 170px;
+    height: 48px;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 0.5em;
+}
+
+.cta:hover {
+    cursor: pointer;
+}
+.s2 {
+    width: 50vw;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.flex-div {
+    display: flex;
+    margin-top: 5em;
+    justify-content: space-between;
+}
+.flex-div .card {
+    width: 40%;
+}
+.card {
+    border: solid white 5px;
+    border-radius: 2em;
+    padding: 2em;
+}
+.card h4 {
+    position: relative;
+    display: inline;
+}
+.card h4::after {
+    content: '';
+    position: absolute;
+    width: 120%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: white;
+}
